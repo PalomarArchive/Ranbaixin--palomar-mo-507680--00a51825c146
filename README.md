@@ -44,8 +44,11 @@ $D(c)\,2^{\#\{p:p\mid c,\ p\nmid A\}}$.
 
 ## Proof and scope
 
-The proof uses congruences to count orbits. Two solutions in unscaled
-coordinates lie in the same orbit precisely when $c$ divides their determinant.
+The proof uses congruences to count orbits. Two positive integer solutions
+$(X,Y)$ and $(U,V)$ of the normalized equation $AX^2-BY^2=c$ lie in the
+same orbit exactly when $c \mid XV-UY$. For solutions $(x,y)$ and $(u,v)$
+of $ax^2-by^2=c$, the corresponding points are $(fx,gy)$ and $(fu,gv)$.
+The test in the original coordinates is therefore $c \mid fg(xv-uy)$.
 The norm identities produce a unit relating the points when the determinant
 condition holds. At odd primes a choice of sign controls the local determinant.
 At 2 the two signs may lose one binary digit, accounting for $D(c)$.
