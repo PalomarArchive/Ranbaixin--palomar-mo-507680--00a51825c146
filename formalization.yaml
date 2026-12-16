@@ -1,0 +1,48 @@
+version: "v0.4"
+project:
+  name: "Counting weighted orbits of generalized Pell equations"
+  description: "For ax² − by² = c with coprime positive a,b, nonsquare ab and nonzero integral c, consider positive solutions in which every prime of x divides a. After scaling to squarefree coefficients, a weighted sum over distinct fundamental-unit orbits is at most W_a(c) for odd c and 2 W_a(c) for even c. The explicit local product is bounded by the divisor count of |c|. A separate primitive orbit bound needs no support assumption. A solution-count corollary requires an additional estimate within each orbit."
+  authors: ["Ranbaixin"]
+  responsible_maintainers: ["Ranbaixin"]
+  license: "Apache-2.0"
+classification:
+  arxiv: ["math.NT"]
+  msc2020: ["11D09", "11A07"]
+sources:
+  - title: "Prime support along generalized Pell chains"
+    type: "other"
+    location: "https://github.com/Ranbaixin/pell-chain-bounds/blob/b3ff3dd096bdbc19cb2a7abcb9fcab51681b1b7b/PAPER.md"
+    authors: ["Ranbaixin"]
+    relationship: "adapts"
+    note: "The direct congruence argument strengthens the orbit-counting part of Section 5 and keeps the local product of Theorem 2. The separate estimate for one chain remains a hypothesis."
+  - title: "Prime divisors of coordinates in a general Pell-type equation"
+    type: "web discussion"
+    relationship: "background"
+    location: "https://mathoverflow.net/q/507680"
+    contributors:
+      - name: "DesmondMiles"
+        role: "problem proposer"
+    note: "A question about Størmer-type bounds for arbitrary right-hand sides."
+related_formalizations:
+  - id: "https://github.com/lefttosolve2/open-math-agents/pull/299527"
+    relationship: "other"
+    note: "Related Lean submission about global cardinality bounds. The weighted orbit statement uses a different counting argument."
+  - id: "https://github.com/lefttosolve2/open-math-agents/pull/301412"
+    relationship: "other"
+    note: "Related reduction separating an obstructed family. No code from it is used."
+status:
+  scope: "The unconditional bounds count orbits. Only the implication to a bound for individual solutions assumes a within-orbit estimate. The p-adic logarithm and height estimates are outside the formalization."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: "agent"
+      models: ["OpenAI GPT-6.3 Astra", "OpenAI GPT-6 family"]
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.35.0 with Mathlib"
+      prompting_notes: "Mathematical development, source comparison, Lean proof development, debugging, documentation and verification."
+review:
+  status: "agent-reviewed"
+  reviewers: ["OpenAI Codex"]
+  notes: "Internal review of the source note by a separate agent. The Lean statement and its scope were checked against the referenced note. No human peer review is claimed."

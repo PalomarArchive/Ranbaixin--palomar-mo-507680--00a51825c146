@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "SupportedPell.weighted_chain_cover",
+    "SupportedPell.weighted_chain_bound",
+    "SupportedPell.same_chain_iff_dvd",
+    "SupportedPell.primitive_chains",
+    "SupportedPell.weight_squarefree",
+    "SupportedPell.weight_le_divisors",
+    "SupportedPell.count_of_chain_estimate"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
